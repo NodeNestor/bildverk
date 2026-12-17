@@ -38,7 +38,7 @@
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
     <PackageReference Include="NetVips" Version="3.2.0" />
-    <PackageReference Include="NetVips.Native" Version="8.18.7" />
+    <PackageReference Include="NetVips.Native" Version="8.18.8" />
   </ItemGroup>
 
   <ItemGroup>
